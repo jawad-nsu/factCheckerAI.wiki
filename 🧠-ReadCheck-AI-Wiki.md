@@ -1,4 +1,4 @@
-# Welcome to the ReadCheck AI documentation! This space will help you understand, use, and contribute to our AI-powered fact-checking Chrome extension.
+Welcome to the ReadCheck AI documentation! This space will help you understand, use, and contribute to our AI-powered fact-checking Chrome extension.
 
 ---
 
