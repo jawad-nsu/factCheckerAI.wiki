@@ -1,5 +1,3 @@
-# 🤖 AI and NLP Components
-
 ### Claim Detection
 - Spacy model with custom rule-based matching
 
