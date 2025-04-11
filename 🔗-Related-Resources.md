@@ -36,6 +36,7 @@ This page collects useful research, tools, documentation, and libraries that sup
 ---
 
 ## 🧠 AI and NLP
+- [GloVe](https://nlp.stanford.edu/projects/glove/)
 
 ---
 
