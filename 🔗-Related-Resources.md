@@ -60,6 +60,8 @@ This page collects useful research, tools, documentation, and libraries that sup
 - [SerpAPI (Google Search API)](https://serpapi.com/)
 - [Wikidata Query Service](https://query.wikidata.org/)
 - [PolitiFact](https://www.politifact.com/)
+- [FactCheck.org](https://www.factcheck.org/)
+- [Snopes](https://www.snopes.com/)
 - [Fever](https://fever.ai/)
 
 ---
