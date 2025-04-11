@@ -6,6 +6,8 @@ This page collects useful research, tools, documentation, and libraries that sup
 ### 2025
 - [The Future of Fact-Checking Isn’t Either/Or — It’s Both](https://www.techpolicy.press/the-future-of-factchecking-isnt-eitheror-its-both/)
 - [Automated Fact-Checking: Developing Generative AI Models to Combat Misinformation in News Articles](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5205943)
+- [Evaluating open-source Large Language Models for automated fact-checking](https://arxiv.org/html/2503.05565v1)
+- [AI-Driven Fact-Checking in Journalism: Enhancing Information Veracity and Combating Misinformation: A Systematic Review](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5122225)
 
 ### 2024
 - [Robust Claim Verification Through Fact Detection](https://arxiv.org/html/2407.18367v1)
@@ -30,6 +32,7 @@ This page collects useful research, tools, documentation, and libraries that sup
 
 ### 2018
 - [ClaimRank: Detecting Check-Worthy Claims in Arabic and English](https://arxiv.org/abs/1804.07587)
+- [Automated Fact Checking: Task formulations, methods and future directions](https://aclanthology.org/C18-1283.pdf)
 
 ### 2017
 - [Toward Automated Fact-Checking: Detecting Check-worthy Factual Claims by ClaimBuster](https://dl.acm.org/doi/abs/10.1145/3097983.3098131)
