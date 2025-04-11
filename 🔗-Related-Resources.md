@@ -31,7 +31,7 @@ This page collects useful research, tools, documentation, and libraries that sup
 
 ---
 
-## Organizations
+## 💼 Organizations
 - [FullFact](https://fullfact.org/)
 
 ---
