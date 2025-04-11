@@ -12,9 +12,11 @@ This page collects useful research, tools, documentation, and libraries that sup
 
 ### 2023
 - [Automated Claim Detection for Fact-checking: A Case Study using Norwegian Pre-trained Language Models](https://aclanthology.org/2023.nodalida-1.1.pdf)
+- [EMERGING TECHNOLOGIES AND AUTOMATED FACT-CHECKING: TOOLS, TECHNIQUES AND ALGORITHMS](https://edam.org.tr/Uploads/Yukleme_Resim/pdf-28-08-2023-23-40-14.pdf)
 
 ### 2022
 - [NEWSCLAIMS: A New Benchmark for Claim Detection from News with Attribute Knowledge](https://aclanthology.org/2022.emnlp-main.403.pdf)
+- [A Survey on Automated Fact-Checking](https://aclanthology.org/2022.tacl-1.11.pdf)
 
 ### 2021
 - [Using NLP for Fact Checking: A Survey](https://www.mdpi.com/2411-9660/5/3/42)
