@@ -5,6 +5,8 @@ This page collects useful research, tools, documentation, and libraries that sup
 
 ### 2021
 - [Using NLP for Fact Checking: A Survey](https://www.mdpi.com/2411-9660/5/3/42)
+- [Toward Automated Factchecking: Developing an Annotation Schema and Benchmark for Consistent Automated Claim Detection](https://dl.acm.org/doi/abs/10.1145/3412869)
+
 
 ### 2018
 - [ClaimRank: Detecting Check-Worthy Claims in Arabic and English](https://arxiv.org/abs/1804.07587)
