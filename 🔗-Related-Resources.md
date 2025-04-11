@@ -13,6 +13,7 @@ This page collects useful research, tools, documentation, and libraries that sup
 
 ### 2017
 - [What is the Essence of a Claim? Cross-Domain Claim Identification](https://aclanthology.org/D17-1218/)
+- [Truth of Varying Shades: Analyzing Language in Fake News and Political Fact-Checking](https://aclanthology.org/D17-1317.pdf)
 
 ---
 
