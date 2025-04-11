@@ -3,10 +3,10 @@ This page collects useful research, tools, documentation, and libraries that sup
 ---
 ## 🧪 Research and Studies
 
-2021
+### 2021
 - [Using NLP for Fact Checking: A Survey](https://www.mdpi.com/2411-9660/5/3/42)
 
-2017
+### 2017
 - [What is the Essence of a Claim? Cross-Domain Claim Identification](https://aclanthology.org/D17-1218/)
 
 ---
