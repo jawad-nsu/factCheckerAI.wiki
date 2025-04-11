@@ -36,6 +36,7 @@ This page collects useful research, tools, documentation, and libraries that sup
 - [SerpAPI (Google Search API)](https://serpapi.com/)
 - [Wikidata Query Service](https://query.wikidata.org/)
 - [PolitiFact](https://www.politifact.com/)
+- [Fever](https://fever.ai/)
 
 ---
 
