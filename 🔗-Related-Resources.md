@@ -3,6 +3,9 @@ This page collects useful research, tools, documentation, and libraries that sup
 ---
 ## 🧪 Research and Studies
 
+### 2025
+- [The Future of Fact-Checking Isn’t Either/Or — It’s Both](https://www.techpolicy.press/the-future-of-factchecking-isnt-eitheror-its-both/)
+
 ### 2024
 - [Robust Claim Verification Through Fact Detection](https://arxiv.org/html/2407.18367v1)
 - [Challenges of Automating Fact-Checking: A Technographic Case Study](https://journals.sagepub.com/doi/10.1177/27523543241280195?icid=int.sj-full-text.citing-articles.1)
