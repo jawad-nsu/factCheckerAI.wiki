@@ -5,6 +5,7 @@ This page collects useful research, tools, documentation, and libraries that sup
 
 ### 2025
 - [The Future of Fact-Checking Isn’t Either/Or — It’s Both](https://www.techpolicy.press/the-future-of-factchecking-isnt-eitheror-its-both/)
+- [Automated Fact-Checking: Developing Generative AI Models to Combat Misinformation in News Articles](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5205943)
 
 ### 2024
 - [Robust Claim Verification Through Fact Detection](https://arxiv.org/html/2407.18367v1)
