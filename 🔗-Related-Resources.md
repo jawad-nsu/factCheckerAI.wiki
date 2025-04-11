@@ -3,6 +3,8 @@ This page collects useful research, tools, documentation, and libraries that sup
 ---
 ## 🧪 Research and Studies
 
+- [What is the Essence of a Claim? Cross-Domain Claim Identification](https://aclanthology.org/D17-1218/)
+
 
 
 ## 📦 Chrome Extension Development
