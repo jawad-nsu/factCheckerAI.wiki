@@ -32,7 +32,7 @@ This page collects useful research, tools, documentation, and libraries that sup
 - [Claim Buster](https://idir.uta.edu/claimbuster/)
 - [SerpAPI (Google Search API)](https://serpapi.com/)
 - [Wikidata Query Service](https://query.wikidata.org/)
-- [PolitiFact RSS Feeds](https://www.politifact.com/rss/)
+- [PolitiFact](https://www.politifact.com/)
 
 ---
 
