@@ -3,6 +3,15 @@ This page collects useful research, tools, documentation, and libraries that sup
 ---
 ## 🧪 Research and Studies
 
+### 2024
+- [Robust Claim Verification Through Fact Detection](https://arxiv.org/html/2407.18367v1)
+
+### 2023
+- [Automated Claim Detection for Fact-checking: A Case Study using Norwegian Pre-trained Language Models](https://aclanthology.org/2023.nodalida-1.1.pdf)
+
+### 2022
+- [NEWSCLAIMS: A New Benchmark for Claim Detection from News with Attribute Knowledge](https://aclanthology.org/2022.emnlp-main.403.pdf)
+
 ### 2021
 - [Using NLP for Fact Checking: A Survey](https://www.mdpi.com/2411-9660/5/3/42)
 - [Toward Automated Factchecking: Developing an Annotation Schema and Benchmark for Consistent Automated Claim Detection](https://dl.acm.org/doi/abs/10.1145/3412869)
