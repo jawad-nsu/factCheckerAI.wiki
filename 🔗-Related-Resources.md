@@ -21,6 +21,7 @@ This page collects useful research, tools, documentation, and libraries that sup
 - [ClaimRank: Detecting Check-Worthy Claims in Arabic and English](https://arxiv.org/abs/1804.07587)
 
 ### 2017
+- [Toward Automated Fact-Checking: Detecting Check-worthy Factual Claims by ClaimBuster](https://dl.acm.org/doi/abs/10.1145/3097983.3098131)
 - [What is the Essence of a Claim? Cross-Domain Claim Identification](https://aclanthology.org/D17-1218/)
 - [Truth of Varying Shades: Analyzing Language in Fake News and Political Fact-Checking](https://aclanthology.org/D17-1317.pdf)
 - ["Liar, Liar Pants on Fire": A New Benchmark Dataset for Fake News Detection](https://arxiv.org/abs/1705.00648)
