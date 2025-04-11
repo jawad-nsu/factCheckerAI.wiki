@@ -17,6 +17,9 @@ This page collects useful research, tools, documentation, and libraries that sup
 - [Toward Automated Factchecking: Developing an Annotation Schema and Benchmark for Consistent Automated Claim Detection](https://dl.acm.org/doi/abs/10.1145/3412869)
 - [Automated Claim Identification Using NLP Features in Student Argumentative Essays](https://educationaldatamining.org/EDM2021/virtual/static/pdf/EDM21_paper_163.pdf)
 
+### 2020
+- [Argument Mining: A Survey](https://direct.mit.edu/coli/article/45/4/765/93362/Argument-Mining-A-Survey)
+
 ### 2018
 - [ClaimRank: Detecting Check-Worthy Claims in Arabic and English](https://arxiv.org/abs/1804.07587)
 
