@@ -35,6 +35,7 @@ This page collects useful research, tools, documentation, and libraries that sup
 ## 💼 Organizations
 - [OriginalityAI](https://originality.ai/)
 - [FullFact](https://fullfact.org/)
+- [Logically](https://logically.ai/)
 
 ---
 
