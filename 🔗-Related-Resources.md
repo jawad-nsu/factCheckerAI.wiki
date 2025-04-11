@@ -5,6 +5,7 @@ This page collects useful research, tools, documentation, and libraries that sup
 
 ### 2024
 - [Robust Claim Verification Through Fact Detection](https://arxiv.org/html/2407.18367v1)
+- [Challenges of Automating Fact-Checking: A Technographic Case Study](https://journals.sagepub.com/doi/10.1177/27523543241280195?icid=int.sj-full-text.citing-articles.1)
 
 ### 2023
 - [Automated Claim Detection for Fact-checking: A Case Study using Norwegian Pre-trained Language Models](https://aclanthology.org/2023.nodalida-1.1.pdf)
