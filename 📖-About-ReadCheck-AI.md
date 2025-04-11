@@ -1,5 +1,3 @@
-# 📖 About ReadCheck AI
-
 **ReadCheck AI** is a Chrome extension that provides real-time, AI-powered fact-checking for online articles, claims, and posts.
 
 ### 🌟 Core Features
