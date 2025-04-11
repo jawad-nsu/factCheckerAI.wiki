@@ -46,6 +46,12 @@ This page collects useful research, tools, documentation, and libraries that sup
 
 ---
 
+## Other Chrome Extensions
+
+- [CaptainFact](https://captainfact.io/)
+
+---
+
 ## 🧠 AI and NLP
 - [GloVe](https://nlp.stanford.edu/projects/glove/)
 
